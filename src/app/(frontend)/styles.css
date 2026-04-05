@@ -1,7 +1,3 @@
-:root {
-  --font-mono: 'Roboto Mono', monospace;
-}
-
 * {
   box-sizing: border-box;
 }
@@ -12,3 +8,12 @@ html {
 
   -webkit-font-smoothing: antialiased;
 }
+
+/*Desktop*/
+:root {
+  --width: 1440px;
+}
+
+/*Tablet*/
+
+/*Mobile*/
